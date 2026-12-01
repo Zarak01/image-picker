@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ImagePicker | Discover Images</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+      <nav class="top-navbar" aria-label="Main navigation">
+        <a class="navbar-logo" href="#">ImagePicker<span>.</span></a>
+
+        <div class="navbar-links">
+          <a href="#footer-info">About</a>
+          <a href="#image-gallery">Explore</a>
+        </div>
+      </nav>
+    <h1>ImagePicker</h1>
+    <p>Search, explore, and discover beautiful images.</p>
+  </header>
+
+  <main>
+    <form id="search-form">
+      <input
+        type="search" id="search-input" placeholder="Search for images..." aria-label="Search images" required>
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="loading-spinner" hidden aria-hidden="true"></div>
+
+    <section
+      id="image-gallery" aria-label="Image search results"></section>
+
+    
+    <!-- ==================== LOAD MORE ==================== -->
+
+    <section class="explore-more" aria-label="Explore more images">
+      <p>There's always more to discover.</p>
+
+      <button id="load-more" type="button" hidden>
+        Load More Images
+        <span aria-hidden="true">↓</span>
+      </button>
+    </section>
+
+  </main>
+
+
+  <!-- ==================== FOOTER ==================== -->
+
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <div class="footer-brand">
+        <h2>ImagePicker<span>.</span></h2>
+        <p>
+          Discover beautiful photography.
+          Explore ideas, find inspiration,
+          and see the world through images.
+        </p>
+      </div>
+
+      <nav class="footer-navigation" aria-label="Footer navigation">
+        <h3>Explore</h3>
+        <a href="#search-input">Search Images</a>
+        <a href="#image-gallery">Browse Gallery</a>
+        <a href="https://unsplash.com/"
+          target="_blank"
+          rel="noopener noreferrer">Unsplash</a>
+      </nav>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 ImagePicker. All rights reserved.</p>
+      <p>Photography powered by Unsplash.</p>
+      <a href="#">Back to Top ↑</a>
+    </div>
+  </footer>
+
+
+  <!-- ========== LIGHTBOX SECTION ========== -->
+  <dialog id="lightbox" aria-label="Image preview">
+
+    <div class="lightbox-content">
+
+      <button
+        id="close-lightbox" type="button" aria-label="Close image preview">
+        &times;
+      </button>
+
+      <img id="lightbox-image" alt="">
+
+      <p id="lightbox-caption"></p>
+
+      <a
+        id="lightbox-source" href="#" target="_blank" rel="noopener noreferrer">
+        View on Unsplash
+      </a>
+
+    </div>
+
+  </dialog>
+
+</body>
+</html>
